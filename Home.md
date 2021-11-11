@@ -1,7 +1,14 @@
-Welcome to the ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children wiki!
+# An educational game platform for primary school children
 
-# Literature Review
+## Advisor
+* Dr. Öğr. Üyesi Gül TOKDEMİR
 
-* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/_new#abstract)
+## Team Members
+* Muhammed Emre KURT - 201711046
+* Ziya Can ERANDAÇ   - 201711023
+* Oğuz HAZNECİ       - 201711037
+* Sinem İlayda Yücel - 201711072
 
+## Documents
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review)
 
