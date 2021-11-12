@@ -1,5 +1,11 @@
 # Table of Contents
-* [Abstarct](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/_new#abstract)
+* [Abstarct](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#abstract)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#introduction)
+* [Importance of Math Games in Education](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#importance-of-math-games-in-education)
+* [How Should The Educational Game Be]( https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#how-should-the-educational-game-be)
+* [Similar Applications]( https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#similar-applications)
+*[Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#conclusion)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#references)
 
 # Abstract
 
