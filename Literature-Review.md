@@ -18,7 +18,7 @@
 > * Games have the potential to allow students to develop familiarity with the number system and with “benchmark numbers” (such as 10s, 100s, and 1000s) and engage in computation practice, building a deeper understanding of operations.
 > * Games support a school-to-home connection. Parents can learn about their children’s mathematical thinking by playing games with them at home[3].
 
-# HOW SHOULD THE EDUCATİONAL GAME BE
+# How Should The Educational Game Be
 > ## Invest in quality art and sound:
 > We all perceive the world through our senses, but children rely more on sensory experiences than adults. That's why you should pay extra attention to the art, animations, sounds and vibrations in your game.
 For young children - young children and preschoolers - experts often recommend brighter and larger visual elements, since young children rarely focus on details. Older children, on the other hand, often enjoy games that require focus and attention to detail.
