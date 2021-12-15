@@ -11,4 +11,5 @@
 
 ## Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review)
+* [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS))
 
