@@ -1,9 +1,9 @@
 # Table of Contents
 
-* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#introduction)
-* [2. Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#importance-of-math-games-in-education)
-* [3. Requirement Specification]( https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#how-should-the-educational-game-be)
-* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#references)
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS)#1-introduction)
+* [2. Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS)#2-overall-description)
+* [3. Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS)#3-requirement-specification)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS)#references)
 
 # 1. Introduction
 ## 1.1 Purpose
