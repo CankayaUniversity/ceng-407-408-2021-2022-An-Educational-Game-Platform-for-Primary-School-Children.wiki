@@ -44,7 +44,7 @@
 
 ### 2.1.1. Class Diagram
 
->![SDD-ClassDiagram](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/SDD-ClassDiagram.png)
+![SDD-ClassDiagram](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/SDD-ClassDiagram.png)
 
 ## 2.2.	Architecture Design of Application
 
@@ -94,5 +94,73 @@
 >**Post Conditions:** Any applied changes are saved.
 >
 >**Priority:** Medium
+
+### 2.2.3. Gameplay Mode
+
+>**Summary:** Player can select the class to play.
 >
+>**Actor:** Player
 >
+>**Precondition:** Player must be on the main menu.
+>
+>**Basic Sequence: **
+>
+>•	The player can choose a class to play.
+>
+>•	After the player chose class to play, can interact with game objects.
+>
+>•	The player can pause the game.
+>
+>•	The player can adjust master volume through the options menu.
+>
+>•	The player can adjust music volume through the options menu.
+>
+>•	The player can exit from the application.
+>
+>**Exception:** None
+>
+>**Post Conditions:** Player can play after any class mode when it finished the chosen class.
+>
+>**Priority:** High
+
+![CoreGame-Draft](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/CoreGame.png)
+
+## 2.3. Activity Diagram
+
+![Activity Diagram](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/SDD-ActivityDiagram.jpg)
+
+# 3. Use Case Realization
+
+## 3.1.	Brief Description of Figure
+
+![SDD-Figure](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/SDD-Image.png)
+
+> The components of the Primath Project are shown in Figure 1. All designed systems of the simulation are shown in the block diagram in the figure. The subsystems of the system are divided into two subcomponents.
+
+### 3.1.1. Graphical User Interface (GUI)
+
+> The GUI design explains the relationship between the actors and the system. There are four subsystems in this design: Main Menu, Settings Menu, Select Grade, and Jokers. The Main Menu is a start page. The Settings Menu contains options for the game, you can change and show the settings. Select Grade, you advance by choosing the class you are a student of. As your class increases, your difficulty level increases as well. Jokers, he gives a hint to the children in the games where the children have difficulty and helps them to learn the games and finish them successfully.
+
+### 3.1.2. Sound Design
+
+> We split the sound design into two. As Game Sound and Music Sound. Game Sounds are in-game sounds that change according to the game children are playing. Music Sound is the music we add to prevent children from getting bored while playing.
+
+# 4. Environment 
+
+## 4.1.	Modeling Environment
+
+> The Environment of the project will be developed using Unity3D and its tools. Additionally, the project will include some free assets from Unity Asset Store to develop the game quicker. To avoid boringness, the environment of the game will construct as much interactive as for primitive school students. For that purpose, the environmental design of the game should not contain violence and adult content. It must contain objects/games such that improve primitive school students to their mathematic skills of miss conceptions. To give the sense of progress and create a better competitive environment, we're going to add items and wildcards to the game to help students move forward using these wildcards where they hang out and prevent them from getting cold up too quickly from the game, and we're not going to ask them to watch/receive advertising or in-game money to generate a financial income from that grocery portion.
+
+# References 
+
+[1] D. Djaouti, J. Alvarez and J.-P. Jessel, "Classifying Serious Games: The G/P/S model," Handbook of Research on Improving Learning and Motivation through Educational Games: Multidisciplinary Approaches, 2011.
+[2] “Serious Game”, Game [Online]. Available: https://en.wikipedia.org/wiki/Serious_game [Accessed 31 December 2021].
+[3] “UML DİAGRAM”, UML [Online]. Available: https://en.wikipedia.org/wiki/Unified_Modeling_Language. [Accessed 31 December 2021].
+[4] “UNITY”, [Online]. Available: https://en.wikipedia.org/wiki/Unity_(game_engine). [Accessed 31 December 2021].
+[5] “Unity Creating Sprites”, Unity [Online]. Available: https://www.tutorialspoint.com/unity/unity_creating_sprites.htm. [Accessed 31 December 2021].
+[6] “User Experience”, UX, [Online]. Available: https://en.wikipedia.org/wiki/User_experience_design. [Accessed 1 October 2022].
+[7] “User Interface”, UI, [Online]. Available: https://en.wikipedia.org/wiki/UI. [Accessed 1 October 2022].
+[8] “Asset”, Unity [Online]. Available: https://unity3d.com/quick-guide-to-unity-asset-store#:~:text=A%20Unity%20asset%20is%20an,of%20file%20that%20Unity%20supports. [Accessed 1 October 2022].
+[9] “Script”, Unity [Online]. Available: https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html. [Accessed 1 October 2022].
+[10] “Textures”, Unity [Online]. Available: https://docs.unity3d.com/560/Documentation/Manual/class-TextureImporter.html. [Accessed 1 October 2022].
+
