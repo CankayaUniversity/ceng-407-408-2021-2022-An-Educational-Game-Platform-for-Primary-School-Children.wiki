@@ -154,13 +154,22 @@
 # References 
 
 [1] D. Djaouti, J. Alvarez and J.-P. Jessel, "Classifying Serious Games: The G/P/S model," Handbook of Research on Improving Learning and Motivation through Educational Games: Multidisciplinary Approaches, 2011.
+
 [2] “Serious Game”, Game [Online]. Available: https://en.wikipedia.org/wiki/Serious_game [Accessed 31 December 2021].
+
 [3] “UML DİAGRAM”, UML [Online]. Available: https://en.wikipedia.org/wiki/Unified_Modeling_Language. [Accessed 31 December 2021].
+
 [4] “UNITY”, [Online]. Available: https://en.wikipedia.org/wiki/Unity_(game_engine). [Accessed 31 December 2021].
+
 [5] “Unity Creating Sprites”, Unity [Online]. Available: https://www.tutorialspoint.com/unity/unity_creating_sprites.htm. [Accessed 31 December 2021].
+
 [6] “User Experience”, UX, [Online]. Available: https://en.wikipedia.org/wiki/User_experience_design. [Accessed 1 October 2022].
+
 [7] “User Interface”, UI, [Online]. Available: https://en.wikipedia.org/wiki/UI. [Accessed 1 October 2022].
+
 [8] “Asset”, Unity [Online]. Available: https://unity3d.com/quick-guide-to-unity-asset-store#:~:text=A%20Unity%20asset%20is%20an,of%20file%20that%20Unity%20supports. [Accessed 1 October 2022].
+
 [9] “Script”, Unity [Online]. Available: https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html. [Accessed 1 October 2022].
+
 [10] “Textures”, Unity [Online]. Available: https://docs.unity3d.com/560/Documentation/Manual/class-TextureImporter.html. [Accessed 1 October 2022].
 
