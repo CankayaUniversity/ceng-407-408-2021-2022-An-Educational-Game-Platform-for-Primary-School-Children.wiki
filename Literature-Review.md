@@ -4,7 +4,7 @@
 * [Importance of Math Games in Education](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#importance-of-math-games-in-education)
 * [How Should The Educational Game Be]( https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#how-should-the-educational-game-be)
 * [Similar Applications]( https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#similar-applications)
-*[Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#conclusion)
+* [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#conclusion)
 * [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Literature-Review#references)
 
 # Abstract
@@ -13,7 +13,7 @@
 
 # Introduction
 
-> Children enjoy playing games and often equate games with fun. Teachers of primary mathematics can capitalise on this fact and design instructional games to motivate children to learn[1]. STEM is a curriculum based on the idea of educating students in four specific disciplines — science, technology, engineering and mathematics — in an interdisciplinary and applied approach. Rather than teach the four disciplines as separate and discrete subjects, STEM integrates them into a cohesive learning paradigm based on real-world applications[2]. (...)
+> Children enjoy playing games and often equate games with fun. Teachers of primary mathematics can capitalise on this fact and design instructional games to motivate children to learn [1]. STEM is a curriculum based on the idea of educating students in four specific disciplines — science, technology, engineering, and mathematics — in an interdisciplinary and applied approach. Rather than teach the four disciplines as separate and discrete subjects, STEM integrates them into a cohesive learning paradigm based on real-world applications [2]. In this document, our goal is to prepare more effective and fun content for our game by looking at similar games that we plan to make to primary school students, examining the topics, and we will examine not only the games that have been made, but also the incomprehensible subjects in mathematics and the methods developed about these topics.
 
 # Importance of Math Games in Education
 
@@ -75,7 +75,7 @@ game should be played for 10 minutes. In addition to these specified periods, 10
 Start by adding a name to the app and choosing a class level. At one grade level, children can switch to playing all skills or manually select the skills they want to practice. For all skills, children can choose one or all of the following: Equals, Not Equals, or Compare. This determines the type of challenge in the game. For example, if children select the "Subtract Within 10" skill and then choose "Equals", the game will start with something like "Equal to 8" and the children must select all the subtraction problems (within 10) displayed on the screen. . It is equal to 8. To start playing the game, children choose one of three game options. The Nearby option allows parents to add up to seven players on other devices via Wi-Fi, the Split Screen option lets kids play on one device against an opponent of any grade level, and the VS Computer option lets kids play against the computer. . All games are timed and the one with the most points wins the round. Parents can view a simple progress report to find out what skills their child is practicing and how well they are doing.[9][10]
 
 # Conclusion
-> In summary, in our project, we have developed an application where children can learn mathematics topics that are suitable for the curriculum that they have difficulty in understanding, and we have made it easier for children to learn by putting various games in it. (...)
+> In summary, in our project, we have planned the developed an application where children can learn mathematics topics that are suitable for the curriculum that they have difficulty in understanding, but also having fun with it. Playing games especially games that have concern to teach something may get boring, but in our game we prevent that issue by making various and interesting games for all classes in primary school (1., 2., 3., and, 4. classes).
 
 # References
 [1] Koay Phong Lee, “The use of mathematical games in teaching primary mathematics” [Online]. Available: https://repository.nie.edu.sg/bitstream/10497/87/1/TME-1-2-172.pdf [Accessed 7 November 2021]
