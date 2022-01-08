@@ -14,4 +14,4 @@
 * [Project Web Page](https://ziyacanerandac.wixsite.com/website)
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Project-Work-Plan)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Design-Document-(SDD))
-* [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS))
+* [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirement-Specification-(SRS))
