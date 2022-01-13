@@ -11,7 +11,7 @@
 
 > The purpose of this Software Design Document (SDD) is to detail the architectural and system design of the project titled as “Primath”. The scope of this project is the complete mathematics misconceptions and make entertainment a part of it. The concept of serious games allows using games for a primary purpose other than pure entertainment [1]. Primath is a serious game which runs on web site.
 >
-> The target audience of this project is kids on primary education. This game will create an opportunity to learn and practice on the different mathematic miss concepts subject. Primath aims to combine this process with entertainment. To provide a better understanding, this SDD includes various diagrams such as UML class diagram, activity diagram, and use case realization diagram.
+> The target audience of this project is kids on primary education. This game will create an opportunity to learn and practice on the different mathematic miss concepts subjects. Primath aims to combine this process with entertainment. To provide a better understanding, this SDD includes various diagrams such as UML class diagram, activity diagram, and use case realization diagram.
 
 ## 1.2.	Scope
 
