@@ -132,7 +132,7 @@
 >
 >**Priority:** High
 
-![CoreGame-Draft](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/CoreGame.png)
+![CoreGame-Draft](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/IngamePic.png)
 
 ## 2.3. Activity Diagram
 
