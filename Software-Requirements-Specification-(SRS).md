@@ -31,6 +31,9 @@
 > **Game Engine:** A Game Engine is defined as being a set of software tools or APIs built to optimize the development of a video game [5].
 >
 > **Storyboard:** Storyboarding your game involves creating a collection of cards that you can move around, representing all your scenes in a logical order [6].
+>
+> **Misconceptions:** Ideas that students hold about concepts which are inaccurate or false, especially in the scientific sense [7].
+
 
 ## 1.4 Overview of the Document
 >The second title of this document contains information about the functionalities of our project. But technical information about this project is in the Requirements Specification title. As a result, both titles explain important information, but the Requirements Specification part especially stands for software developers, while the Overall Description can be understandable for any person.
@@ -88,4 +91,8 @@
 [5] “Game Engine”, gamescrye, [Online]. Available: https://gamescrye.com/blog/what-is-a-game-engine/. [Accessed 9 December 2021].
 
 [6] “STORYBOARD”, Boords, [Online]. Available: https://boords.com/how-to-storyboard/video-game-storyboarding-step-by-step-guide-for-2021. [Accessed 10 November 2021].
+
+[7] “Misconceptions”,[Online]. Available: https://www.igi-global.com/dictionary/english-learners-el-and-computer-science-cs-learning/58705 [Accessed 10 November 2021].
+
+
 
