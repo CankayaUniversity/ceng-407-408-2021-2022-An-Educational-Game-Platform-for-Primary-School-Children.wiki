@@ -11,7 +11,7 @@
 
 > The purpose of this Software Design Document (SDD) is to detail the architectural and system design of the project titled as “Primath”. The scope of this project is the complete mathematics misconceptions and make entertainment a part of it. The concept of serious games allows using games for a primary purpose other than pure entertainment [1]. Primath is a serious game which runs on web site.
 >
-> The target audience of this project is kids on primary education. This game will create an opportunity to learn and practice on the different mathematic miss concepts techniques. Primath aims to combine this process with entertainment. To provide a better understanding, this SDD includes various diagrams such as UML class diagram, activity diagram, and use case realization diagram.
+> The target audience of this project is kids on primary education. This game will create an opportunity to learn and practice on the different mathematic miss concepts subject. Primath aims to combine this process with entertainment. To provide a better understanding, this SDD includes various diagrams such as UML class diagram, activity diagram, and use case realization diagram.
 
 ## 1.2.	Scope
 
@@ -37,6 +37,7 @@
 |ASSET| A Unity asset is an item that you can use in your game or Project [8].|
 |SCRIPT| Unity allows you to create your own Components using scripts. These allow you to trigger game events, modify Component properties over time and respond to user input in any way you like [9].|
 |TEXTURES| Unity recognizes any image or movie file in a 3D project’s Assets folder as a Texture (in 2D projects, they are saved as Sprites) [10].|
+|MISCONCEPTIONS|Ideas that students hold about concepts which are inaccurate or false, especially in the scientific sense[11].|
 
 ## 1.4.	Overview of Document
 
@@ -180,4 +181,6 @@
 [9] “Script”, Unity [Online]. Available: https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html. [Accessed 1 October 2022].
 
 [10] “Textures”, Unity [Online]. Available: https://docs.unity3d.com/560/Documentation/Manual/class-TextureImporter.html. [Accessed 1 October 2022].
+
+[11] “Misconceptions”,[Online]. Available: https://www.igi-global.com/dictionary/english-learners-el-and-computer-science-cs-learning/58705 [Accessed 1 October 2022].
 
