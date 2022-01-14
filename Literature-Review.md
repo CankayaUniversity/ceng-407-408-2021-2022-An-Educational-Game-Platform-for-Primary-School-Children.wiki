@@ -17,12 +17,12 @@
 
 # Importance of Math Games in Education
 
-> People of all ages love to play games that are fun and motivating. Games give students opportunities to explore fundamental number concepts, such as the counting sequence, one-to-one correspondence, and computation strategies. Engaging mathematical games can also encourage students to explore number combinations, place value, patterns, and other important mathematical concepts. Further, they afford opportunities for students to deepen their mathematical understanding and reasoning. Teachers should provide repeated opportunities for students to play games, then let the mathematical ideas emerge as students notice new patterns, relationships, and strategies. Games are an important tool for learning in elementary school mathematics classrooms:
-> * Playing games encourages strategic mathematical thinking as students find different strategies for solving problems and deepen their understanding of numbers.
-> * When played repeatedly, games support students’ development of computational fluency.
-> * Games present opportunities for practice, often without the need for teachers to provide the problems. Teachers can then observe or assess students and work with individuals or small groups of students.
-> * Games have the potential to allow students to develop familiarity with the number system and with “benchmark numbers” (such as 10s, 100s, and 1000s) and engage in computation practice, building a deeper understanding of operations.
-> * Games support a school-to-home connection. Parents can learn about their children’s mathematical thinking by playing games with them at home[3].
+> Fun and inspiring games are enjoyed by people of all ages. Students may learn about basic number concepts including counting sequences, one-to-one correspondence, and calculation procedures through games. Number combinations, place value, patterns, and other fundamental mathematical topics may all be explored through engaging mathematical games. Students can also use them to improve their mathematical thinking and knowledge. Teachers should give children many chances to play games, then wait for the mathematical concepts to emerge when students detect new patterns, links, and tactics. In primary school mathematics classes, games are a significant technique for learning:
+> * Playing games improves strategic mathematical thinking by allowing students to experiment with different problem-solving tactics while also deepening their comprehension of numbers.
+> * Games that are played repeatedly help kids improve computational fluency.
+> * Games give practice opportunities without requiring teachers to provide the issues. Teachers can then watch or assess pupils and work with single students or small groups.
+> * Games have the ability to help students get more familiar with the number system and "benchmark numbers" (such as the tens, hundredths, and thousandths) as well as engage in computation exercise, allowing them to gain a better knowledge of operations.
+> * Games facilitate the transfer of knowledge from the classroom to the home. Playing games with their children at home can help parents understand more about their children's mathematical thinking [3].
 
 # How Should The Educational Game Be
 > ## Invest in quality art and sound:
