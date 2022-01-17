@@ -1,1 +1,1 @@
-* [Ceng407_ProjectReport](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/Ceng407_ProjectReport.pdf)
+* [Ceng407_ProjectReport (Click here to see project report)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/Ceng407_ProjectReport.pdf)
