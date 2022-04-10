@@ -16,3 +16,4 @@
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Design-Document-(SDD))
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Software-Requirements-Specification-(SRS))
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/Ceng407_ProjectReport.pdf)
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/wiki/Test-Plan)
