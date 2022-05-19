@@ -96,7 +96,7 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |Setup|Second game Button Started the Second game.|
 |Procedure|[A0] Select “Oyna” from main page|
 |   ---   | [A1] Select “1. Sınıf” from second page.|
-|   ---   | [A2] 2st grade games will be listed.|
+|   ---   | [A2] 1st grade games will be listed.|
 |   ---   | [A3] User select “2.Oyun” and game will be start.|
 
 |TC ID|GUİ.ThirdGameButton|
@@ -109,9 +109,22 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |Setup|1st grade games must be selected.|
 |Procedure|[A0] Select “Oyna” from main page|
 |   ---   | [A1] Select “1. Sınıf” from second page.|
-|   ---   | [A2] 2st grade games will be listed.|
-|   ---   | [A3] User select “2.Oyun” and game will be start.|
+|   ---   | [A2] 1st grade games will be listed.|
+|   ---   | [A3] User select “3.Oyun” and game will be start.|
 
+|TC ID|GUİ. BackButton|
+|   ---   |   ---   |
+|Purpose|Select "<--" button. Player Can goes back to the previous page|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| The state of being on a page other than the main page|
+|Setup|“<-- “ Button return previous page|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “1. Sınıf” from second page.|
+|   ---   | [A2] 3st grade games will be listed.|
+|   ---   | [A3] When  Player Select "<--" button,it will return previous page|
+|Cleanup|Previous page|
 
 
 
