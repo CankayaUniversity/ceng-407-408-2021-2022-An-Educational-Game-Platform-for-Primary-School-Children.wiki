@@ -218,6 +218,20 @@ When the player clicks the BackButton button, it goes back to the previous page
 |   ---   | [A3] When  Player Select "<--" button,it will return previous page|
 |Cleanup|Previous page|
 
+## 2.5 Third Grade Games (TGG)
+## Game One (GO)
+### Left Button (TGG.GO.LB)
+Player clicks the button to check the answer is true or not.
+### Middle Button (TGG.GO.MB)
+Player clicks the button to check the answer is true or not.
+### Right Button (TGG.GO.RB)
+Player clicks the button to check the answer is true or not.
+
+|TC ID|GUİ. Requirements|Priority|Scenario Description|
+|TGG.GO.LB.01|3.2.3|H|Player clicks the left button to answer the question.|
+|TGG.GO.MB.02|3.2.3|H|Player clicks the middle button to answer the question.|
+|TGG.GO.MB.03|3.2.3|H|Player clicks the right button to answer the question.|
+|   ---   |   ---   |
 
 
 
