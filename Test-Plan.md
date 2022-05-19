@@ -73,6 +73,19 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |   ---   | [A2] 1st grade games will be listed.  |
 
 
+|TC ID|GUİ.FirstGameButton|
+|   ---   |   ---   |
+|Purpose|Select "1.Oyun" button. Player Can play the first game of the 1st grade|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| The game is executed.|
+|Setup|1st grade games must be selected.|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “1. Sınıf” from second page.|
+|   ---   | [A2] 1st grade games will be listed.|
+|   ---   | [A3] User select “1.Oyun” and game will be start.|
+
 
 
 
