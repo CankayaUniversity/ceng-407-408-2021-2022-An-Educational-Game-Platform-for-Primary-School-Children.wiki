@@ -34,3 +34,30 @@ This section contains test cases and test plans for grade 2 games. Grade 2 games
 This section includes test scenarios and test plans for Third Grade Games. Third Grade Games includes objects, pause and resume options. Participants must check whether the objects' buttons and mechanics work correctly. Testing these requirements will occur later in this document.
 
 ### 2.6 Fourth Grade Game (FGG)
+This section includes test scenarios and test plans for Fourth Grade Games. Participants must check whether drag-drop operations are run correctly and desired conditions are met according to complete levels. Testing these requirements will occur later in this document.
+
+## 2.3.1 - First-Grade Button (GUİ.FrstGradeButton) 
+The player enters first grade games by clicking the FrstGradeButton button.
+
+## 2.3.2- First-Game Button (GUİ.FirstGameButton)
+The player enters first game of first grade games by clicking the First Game Button.
+
+## 2.4.3- Second-Game Button (GUİ.SecondGameButton)
+The player enters Second game of first grade games by clicking the Second Game Button.
+
+## 2.3.4- Third-Game Button(GUİ.ThirdGameButton)
+The player enters Third game of first grade games by clicking the Third Game Button.
+
+## 2.4.4- Back Button (GUİ. BackButton)
+When the player clicks the BackButton button, it goes back to the previous page.
+
+|TC ID|Requirements|Priority|Scenario Description|
+|   ---   |   ---   |   ---   |   ---   | 
+|GUİ.FrstGradeButton|2.1|H|Select "First Grade" button. After selecting, games will be displayed|
+|GUİ.FirstGameButton|2.1|H|Select "First Game" button. After selecting, first game will be displayed|
+|GUİ.SecondGameButton|2.1|H|Select "Second Game" button. After selecting, second game will be displayed|
+|GUİ.ThirdGameButton|2.1|H|Select "Third Game" button. After selecting, third game will be displayed|
+|GUİ. BackButton|2.1|H|Select “BackButton”. After selecting, previous page will be displayed|
+
+
+
