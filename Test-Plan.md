@@ -42,13 +42,13 @@ The player enters first grade games by clicking the FrstGradeButton button.
 ### 2.3.2- First-Game Button (GUİ.FirstGameButton)
 The player enters first game of first grade games by clicking the First Game Button.
 
-### 2.4.3- Second-Game Button (GUİ.SecondGameButton)
+### 2.3.3- Second-Game Button (GUİ.SecondGameButton)
 The player enters Second game of first grade games by clicking the Second Game Button.
 
 ### 2.3.4- Third-Game Button(GUİ.ThirdGameButton)
 The player enters Third game of first grade games by clicking the Third Game Button.
 
-### 2.4.4- Back Button (GUİ. BackButton)
+### 2.3.4- Back Button (GUİ. BackButton)
 When the player clicks the BackButton button, it goes back to the previous page.
 
 |TC ID|Requirements|Priority|Scenario Description|
@@ -123,6 +123,98 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |Procedure|[A0] Select “Oyna” from main page|
 |   ---   | [A1] Select “1. Sınıf” from second page.|
 |   ---   | [A2] 3st grade games will be listed.|
+|   ---   | [A3] When  Player Select "<--" button,it will return previous page|
+|Cleanup|Previous page|
+
+
+### 2.4.1 - Second-Grade Button (GUİ.ScndGradeButton)
+The player enters second grade games by clicking the ScndGradeButton button.
+
+### 2.4.2- First-Game Button (GUİ.FirstGameButton)
+The player enters first game of second grade games by clicking the First Game Button
+
+### 2.4.3- Second-Game Button (GUİ.SecondGameButton)
+The player enters Second game of second grade games by clicking the Second Game Button
+
+### 2.4.3- Third-Game Button(GUİ.ThirdGameButton)
+The player enters Third game of second grade games by clicking the Third Game Button
+
+### 2.4.4- Back Button (GUİ. BackButton)
+When the player clicks the BackButton button, it goes back to the previous page
+
+
+|TC ID|Requirements|Priority|Scenario Description|
+|   ---   |   ---   |   ---   |   ---   | 
+|GUİ.ScndGradeButton|2.1|H|Select "Second Grade" button. After selecting, games will be displayed|
+|GUİ.FirstGameButton|2.1|H|Select "First Game" button. After selecting, first game will be displayed|
+|GUİ.SecondGameButton|2.1|H|Select "Second Game" button. After selecting, second game will be displayed|
+|GUİ.ThirdGameButton|2.1|H|Select "Third Game" button. After selecting, third game will be displayed|
+|GUİ. BackButton|2.1|H|Select “BackButton”. After selecting, previous page will be displayed|
+
+
+|TC ID|GUİ.ScndGradeButton|
+|   ---   |   ---   |
+|Purpose|Select "2.Sınıf” button. Player can choose different games from first grade games.|
+|Requirements|2.1|
+|Priority|High|
+|Estimated Time Needed|Under 1 Minutes.|
+|Dependency| The game is executed.|
+|Setup|The game need open from the browser.|
+|Procedure|[A0] Select “Oyna” from main page.|
+|   ---   | [A1] Select “2. Sınıf” from second page.  |
+|   ---   | [A2] 2st grade games will be listed.  |
+
+
+|TC ID|GUİ.FirstGameButton|
+|   ---   |   ---   |
+|Purpose|Select "1.Oyun" button. Player Can play the first game of the 2st grade|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| 2st grade games must be selected|
+|Setup|2st grade games must be selected.|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “2. Sınıf” from second page.|
+|   ---   | [A2] 2st grade games will be listed.|
+|   ---   | [A3] User select “2.Oyun” and game will be start.|
+
+|TC ID|GUİ.SecondGameButton|
+|   ---   |   ---   |
+|Purpose|Select "2.Oyun" button. Player Can play the second game of the 2st grade|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| 2st grade games must be selected|
+|Setup|Second game Button Started the Second game.|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “2. Sınıf” from second page.|
+|   ---   | [A2] 2st grade games will be listed.|
+|   ---   | [A3] User select “2.Oyun” and game will be start.|
+
+|TC ID|GUİ.ThirdGameButton|
+|   ---   |   ---   |
+|Purpose|Select "3.Oyun" button. Player Can play the third game of the 2st grade|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| Second game Button Started the Third game|
+|Setup|2st grade games must be selected.|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “2. Sınıf” from second page.|
+|   ---   | [A2] 2st grade games will be listed.|
+|   ---   | [A3] User select “3.Oyun” and game will be start.|
+
+|TC ID|GUİ. BackButton|
+|   ---   |   ---   |
+|Purpose|Select "<--" button. Player Can goes back to the previous page|
+|Requirements|2.1|
+|Priority|High|
+|Estimated |1 Minutes|
+|Dependency| The state of being on a page other than the main page|
+|Setup|“<-- “ Button return previous page|
+|Procedure|[A0] Select “Oyna” from main page|
+|   ---   | [A1] Select “2. Sınıf” from second page.|
+|   ---   | [A2] 2st grade games will be listed.|
 |   ---   | [A3] When  Player Select "<--" button,it will return previous page|
 |Cleanup|Previous page|
 
