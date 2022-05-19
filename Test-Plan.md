@@ -36,19 +36,19 @@ This section includes test scenarios and test plans for Third Grade Games. Third
 ### 2.6 Fourth Grade Game (FGG)
 This section includes test scenarios and test plans for Fourth Grade Games. Participants must check whether drag-drop operations are run correctly and desired conditions are met according to complete levels. Testing these requirements will occur later in this document.
 
-## 2.3.1 - First-Grade Button (GUİ.FrstGradeButton) 
+### 2.3.1 - First-Grade Button (GUİ.FrstGradeButton) 
 The player enters first grade games by clicking the FrstGradeButton button.
 
-## 2.3.2- First-Game Button (GUİ.FirstGameButton)
+### 2.3.2- First-Game Button (GUİ.FirstGameButton)
 The player enters first game of first grade games by clicking the First Game Button.
 
-## 2.4.3- Second-Game Button (GUİ.SecondGameButton)
+### 2.4.3- Second-Game Button (GUİ.SecondGameButton)
 The player enters Second game of first grade games by clicking the Second Game Button.
 
-## 2.3.4- Third-Game Button(GUİ.ThirdGameButton)
+### 2.3.4- Third-Game Button(GUİ.ThirdGameButton)
 The player enters Third game of first grade games by clicking the Third Game Button.
 
-## 2.4.4- Back Button (GUİ. BackButton)
+### 2.4.4- Back Button (GUİ. BackButton)
 When the player clicks the BackButton button, it goes back to the previous page.
 
 |TC ID|Requirements|Priority|Scenario Description|
@@ -58,6 +58,22 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |GUİ.SecondGameButton|2.1|H|Select "Second Game" button. After selecting, second game will be displayed|
 |GUİ.ThirdGameButton|2.1|H|Select "Third Game" button. After selecting, third game will be displayed|
 |GUİ. BackButton|2.1|H|Select “BackButton”. After selecting, previous page will be displayed|
+
+
+|TC ID|GUİ.FrstGradeButton|
+|   ---   |   ---   |
+|Purpose|Select "1.Sınıf” button. Player can choose different games from first grade games.|
+|Requirements|2.1|
+|Priority|High|
+|Estimated Time Needed|Under 1 Minutes.|
+|Dependency| The game is executed.|
+|Setup|The game need open from the browser.|
+|Procedure|[A0] Select “Oyna” from main page.|
+|   ---   | [A1] Select “1. Sınıf” from second page.  |
+|   ---   | [A2] 1st grade games will be listed.  |
+
+
+
 
 
 
