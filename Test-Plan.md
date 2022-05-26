@@ -373,8 +373,8 @@ When the player clicks the BackButton button, it goes back to the previous page.
 ![Testcaseresult4grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult4.PNG)
 
 ## 3.2 Summary of Test Results
-![TotalTestcaseresult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestresult.PNG)
+![TotalTestcaseresult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcases.PNG)
 
 ## 3.3 Exit Criteria
-![TotalTestcaseresultmetornot](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testresultmetornot.PNG)
+![TotalTestcaseresultmetornot](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcasesresultmetornot.PNG)
 
