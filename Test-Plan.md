@@ -46,8 +46,8 @@ Player interacts with the handle of music level.
 
 |TC ID|Requirements|Priority|Scenario Description|
 |   ---   |   ---   |   ---   |   ---   | 
-|ST.SML|3.2.2|M|Music handler moved to right, music sound increased. Music handler moved to left, sound sound decreased.|
-|ST.SSL|3.2.2|M|Sound handler moved to right, music sound increased. Sound handler moved to left, sound sound decreased.|
+|ST.SML|3.2.2|M|Music handler moved to right, music sound increased. Music handler moved to left, sound decreased.|
+|ST.SSL|3.2.2|M|Sound handler moved to right, music sound increased. Sound handler moved to left, sound decreased.|
 
 ## 2.3 First Grade Games (FGG)
 
