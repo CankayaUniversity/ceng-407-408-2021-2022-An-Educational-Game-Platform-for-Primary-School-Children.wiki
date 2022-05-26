@@ -36,6 +36,19 @@ This section includes test scenarios and test plans for Third Grade Games. Third
 ### 2.6 Fourth Grade Games (FGG)
 This section includes test scenarios and test plans for Fourth Grade Games. Participants must check whether drag-drop operations are run correctly and desired conditions are met according to complete levels. Testing these requirements will occur later in this document.
 
+## 2.2 Settings (ST)
+
+### Set Music Level (ST.SML)
+Player interacts with the handle of music level.
+
+### Set Sound Level (ST.SSL)
+Player interacts with the handle of music level.
+
+|TC ID|Requirements|Priority|Scenario Description|
+|   ---   |   ---   |   ---   |   ---   | 
+|ST.SSL|3.2.2|M|Music handler moved to right, music sound increased. Music handler moved to left, sound sound decreased.|
+|ST.SSL|3.2.2|M|Sound handler moved to right, music sound increased. Sound handler moved to left, sound sound decreased.|
+
 ## 2.3 First Grade Games (FGG)
 
 ### 2.3.1 - First-Grade Button (GUİ.FrstGradeButton) 
