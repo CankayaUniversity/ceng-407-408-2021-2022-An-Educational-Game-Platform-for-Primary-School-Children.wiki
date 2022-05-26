@@ -145,7 +145,6 @@ The player enters Third game of second grade games by clicking the Third Game Bu
 ### 2.4.4- Back Button (GUİ. BackButton)
 When the player clicks the BackButton button, it goes back to the previous page
 
-
 |TC ID|Requirements|Priority|Scenario Description|
 |   ---   |   ---   |   ---   |   ---   | 
 |GUİ.ScndGradeButton|2.1|H|Select "Second Grade" button. After selecting, games will be displayed|
@@ -153,7 +152,6 @@ When the player clicks the BackButton button, it goes back to the previous page
 |GUİ.SecondGameButton|2.1|H|Select "Second Game" button. After selecting, second game will be displayed|
 |GUİ.ThirdGameButton|2.1|H|Select "Third Game" button. After selecting, third game will be displayed|
 |GUİ. BackButton|2.1|H|Select “BackButton”. After selecting, previous page will be displayed|
-
 
 |TC ID|GUİ.ScndGradeButton|
 |   ---   |   ---   |
@@ -166,7 +164,6 @@ When the player clicks the BackButton button, it goes back to the previous page
 |Procedure|[A0] Select “Oyna” from main page.|
 |   ---   | [A1] Select “2. Sınıf” from second page.  |
 |   ---   | [A2] 2st grade games will be listed.  |
-
 
 |TC ID|GUİ.FirstGameButton|
 |   ---   |   ---   |
@@ -237,21 +234,25 @@ Player clicks the button to check the answer is true or not.
 |TGG.GO.MB.02|3.2.3|H|Player clicks the middle button to answer the question.|
 |TGG.GO.MB.03|3.2.3|H|Player clicks the right button to answer the question.|
 
-
-
 ## Game Two  (GT)
 ### Interact With Game Objects (TGG.GT.IO)
 Player holds and drags the correct game object to pass the given question.
 
 |TC ID|GUİ. Requirements|Priority|Scenario Description|
 |   ---   |   ---   |   ---   |   ---   |
-|TGG.GO.IO.01|3.2.3|H|Player clicks the left button to answer the question.|
-
-
+|TGG.GT.IO.01|3.2.3|H|Player clicks the left button to answer the question.|
 
 ## Game Three (GTH)
+### Interact With Game Objects (TGG.GTH.IO.01)
+Player holds and drags the game objects to the mid-core game objects.
 
+### Interact With Game Objects (TGG.GTH.IO.02)
+Player clicks the core objects in order.
 
+|TC ID|GUİ. Requirements|Priority|Scenario Description|
+|   ---   |   ---   |   ---   |   ---   |
+|TGG.GTH.IO.01|3.2.3|H|Player selects and drags the one of the game objects to the top of core objects, fill the blanks.|
+|TGG.GTH.IO.02|3.2.3|H|Player Clicks the one of the game objects, if it is in right order turns green otherwise red.|
 
 ## 2.6 Fourth Grade Game (FGG)
 
@@ -278,7 +279,6 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |GUİ.ThirdGameButton|2.1|H|Select "Third Game" button. After selecting, third game will be displayed|
 |GUİ. BackButton|2.1|H|Select “BackButton”. After selecting, previous page will be displayed|
 
-
 |TC ID|GUİ.FrthGradeButton|
 |   ---   |   ---   |
 |Purpose|Select "4.Sınıf” button. Player can choose different games from fourth grade games.|
@@ -290,7 +290,6 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |Procedure|[A0] Select “Oyna” from main page.|
 |   ---   | [A1] Select “4. Sınıf” from second page.  |
 |   ---   | [A2] 4th grade games will be listed.  |
-
 
 |TC ID|GUİ.FirstGameButton|
 |   ---   |   ---   |
