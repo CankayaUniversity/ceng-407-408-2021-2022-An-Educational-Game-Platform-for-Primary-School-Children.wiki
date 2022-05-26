@@ -13,7 +13,7 @@ This document contains the test plan of the use cases, test cases, and test desi
 |FGG| First Grade Games|
 |SGG| Second Grade Games|
 |TGG| Third Grade Games|
-|FGS| Fourth Grade Game|
+|FGS| Fourth Grade Games|
 
 # Features To Be Tested
 Each section lists the main features to be checked and provides a brief overview of them all. At the end of this document there will be a Test Design Specification added for each major feature
@@ -33,7 +33,7 @@ This section contains test cases and test plans for grade 2 games. Grade 2 games
 ### 2.5 Third Grade Games (TGG)
 This section includes test scenarios and test plans for Third Grade Games. Third Grade Games includes objects, pause and resume options. Participants must check whether the objects' buttons and mechanics work correctly. Testing these requirements will occur later in this document.
 
-### 2.6 Fourth Grade Game (FGG)
+### 2.6 Fourth Grade Games (FGG)
 This section includes test scenarios and test plans for Fourth Grade Games. Participants must check whether drag-drop operations are run correctly and desired conditions are met according to complete levels. Testing these requirements will occur later in this document.
 
 ## 2.3 First Grade Games (FGG)
