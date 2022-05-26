@@ -344,3 +344,9 @@ When the player clicks the BackButton button, it goes back to the previous page.
 |   ---   | [A2] 3st grade games will be listed.|
 |   ---   | [A3] When  Player Select "<--" button,it will return previous page|
 |Cleanup|Previous page|
+
+##3.Test Results
+#3.1 Individual Test Results
+
+![Testcaseresult2grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult2.PNG)
+
