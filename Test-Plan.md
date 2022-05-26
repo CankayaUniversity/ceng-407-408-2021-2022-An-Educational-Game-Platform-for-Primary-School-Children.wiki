@@ -347,8 +347,9 @@ When the player clicks the BackButton button, it goes back to the previous page.
 
 # 3.Test Results
 ## 3.1 Individual Test Results
+
 ### First Grade
-![Testcaseresult1grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/commit/3c8f7075318e7d4dbef68924b7ffa2fa632f9a11#diff-0360520c29dec7b9a298923a6a8aa01a64a72154fa85af554e8ddbd827dff057)
+![Testcaseresult1grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult1.PNG)
 
 ### Second Grade 
 ![Testcaseresult2grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult2.PNG)
