@@ -374,7 +374,8 @@ When the player clicks the BackButton button, it goes back to the previous page.
 
 ## 3.2 Summary of Test Results
 ![TotalTestcaseresult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcases.PNG)
+We have executed 23 test cases and all of them are passed
 
 ## 3.3 Exit Criteria
 ![TotalTestcaseresultmetornot](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcasesresultmetornot.PNG)
-
+We have executed all test cases and 100% of test cases are passed. All of the high and medium priority test cases are passed. Exit criteria is met
