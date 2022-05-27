@@ -233,12 +233,12 @@ When the player clicks the BackButton button, it goes back to the previous page
 
 ## 2.5 Third Grade Games (TGG)
 
-## Game One (GO)
-### Left Button (TGG.GO.LB)
+## 2.5.1 Game One (GO)
+### 2.5.1.1 Left Button (TGG.GO.LB)
 Player clicks the button to check the answer is true or not.
-### Middle Button (TGG.GO.MB)
+### 2.5.1.2 Middle Button (TGG.GO.MB)
 Player clicks the button to check the answer is true or not.
-### Right Button (TGG.GO.RB)
+### 2.5.1.3 Right Button (TGG.GO.RB)
 Player clicks the button to check the answer is true or not.
 
 |TC ID|GUİ. Requirements|Priority|Scenario Description|
@@ -247,19 +247,19 @@ Player clicks the button to check the answer is true or not.
 |TGG.GO.MB.02|3.2.3|H|Player clicks the middle button to answer the question.|
 |TGG.GO.MB.03|3.2.3|H|Player clicks the right button to answer the question.|
 
-## Game Two  (GT)
-### Interact With Game Objects (TGG.GT.IO)
+## 2.5.2 Game Two  (GT)
+### 2.5.2.1 Interact With Game Objects (TGG.GT.IO)
 Player holds and drags the correct game object to pass the given question.
 
 |TC ID|GUİ. Requirements|Priority|Scenario Description|
 |   ---   |   ---   |   ---   |   ---   |
 |TGG.GT.IO.01|3.2.3|H|Player clicks the left button to answer the question.|
 
-## Game Three (GTH)
-### Interact With Game Objects (TGG.GTH.IO.01)
+## 2.5.3 Game Three (GTH)
+### 2.5.3.1 Interact With Game Objects (TGG.GTH.IO.01)
 Player holds and drags the game objects to the mid-core game objects.
 
-### Interact With Game Objects (TGG.GTH.IO.02)
+### 2.5.3.2 Interact With Game Objects (TGG.GTH.IO.02)
 Player clicks the core objects in order.
 
 |TC ID|GUİ. Requirements|Priority|Scenario Description|
