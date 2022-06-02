@@ -364,23 +364,23 @@ When the player clicks the BackButton button, it goes back to the previous page.
 ![TestcaseresultSettings](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/SettingsTestResults.png)
 
 ### First Grade
-![Testcaseresult1grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult1.png)
+![Testcaseresult1grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/DocumentsUsedInWiki/testcaseresult1.png)
 
 ### Second Grade 
-![Testcaseresult2grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult2.PNG)
+![Testcaseresult2grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/DocumentsUsedInWiki/testcaseresult2.PNG)
 
 ### Third Grade 
 ![Testcaseresult3grade](https://github.com/krtemre/Ceng407-ProjectPictures/blob/main/TestResultGThree.png)
 
 ### Fourth Grade 
-![Testcaseresult4grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/testcaseresult4.PNG)
+![Testcaseresult4grade](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/DocumentsUsedInWiki/testcaseresult4.PNG)
 
 ## 3.2 Summary of Test Results
-![TotalTestcaseresult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcases.PNG)
+![TotalTestcaseresult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/DocumentsUsedInWiki/totaltestcases.PNG)
 
 We have executed 23 test cases and all of them are passed
 
 ## 3.3 Exit Criteria
-![TotalTestcaseresultmetornot](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/totaltestcasesresultmetornot.PNG)
+![TotalTestcaseresultmetornot](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-An-Educational-Game-Platform-for-Primary-School-Children/blob/main/DocumentsUsedInWiki/totaltestcasesresultmetornot.PNG)
 
 We have executed all test cases and 100% of test cases are passed. All of the high and medium priority test cases are passed. Exit criteria is met
