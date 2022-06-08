@@ -136,13 +136,14 @@
 
 ## Constraints
 This game can be integrated into the web page and played from the web page for the minimum system requirement of the video card gtx 1050 or higher, the processor 7th generation or higher, Ram needs to be 8gb or more.
-The minimum system opening and open again time of the program is 10 seconds, and this time may vary in higher-level systems.
-The time to switch to the game sections and play the games is 5 seconds in the minimum system, and the time may vary in higher systems.
+The minimum system opening and reopen time of the program is 10 seconds, and this time may vary in higher-level systems.
+The time to select the game sections and play the games is 5 seconds in the minimum system, and the time may vary in higher systems.
 In-game fps at minimum system requirement shows values between 100 and 120, while it may vary on higher systems.
-User games can not be played in-game by connecting external equipment other than mouse and keyboard.
-In the game, if the given time and life rights expire; the user will not be able to continue the game and will have to play the game again.
-The user can not access the games without an internet connection.
+User cannot play games in-game by connecting external hardware other than mouse and keyboard.
+In the game, if the given time and life count expire; the user will not be able to continue the game and will have to restart the game.
+The user cannot access the games without an internet connection.
 Other restrictions will be determined by the company.
+
 
 ## 2.3. Activity Diagram
 
@@ -171,7 +172,7 @@ Other restrictions will be determined by the company.
 > The Environment of the project will be developed using Unity3D and its tools. Additionally, the project will include some free assets from Unity Asset Store to develop the game quicker. To avoid boringness, the environment of the game will construct as much interactive as for primitive school students. For that purpose, the environmental design of the game should not contain violence and adult content. It must contain objects/games such that improve primitive school students to their mathematic skills of miss conceptions. To give the sense of progress and create a better competitive environment, we're going to add items and wildcards to the game to help students move forward using these wildcards where they hang out and prevent them from getting cold up too quickly from the game, and we're not going to ask them to watch/receive advertising or in-game money to generate a financial income from that grocery portion.
 
 # Acknowledgment:
-Our advisor is assist for their support throughout our project, Prof. Dr. Gül Tokdemir and owner of Activate Business Environment, Meltem Koca we would like to thank them for their experience, knowledge and contribution to our project.
+We would like to thank our advisor Assist. Prof. Dr. Gül Tokdemir and Meltem Koca, the founder of the Activate company, for their support, knowledge and contributions to our project.
 
 # References 
 
