@@ -171,8 +171,6 @@ Other restrictions will be determined by the company.
 
 > The Environment of the project will be developed using Unity3D and its tools. Additionally, the project will include some free assets from Unity Asset Store to develop the game quicker. To avoid boringness, the environment of the game will construct as much interactive as for primitive school students. For that purpose, the environmental design of the game should not contain violence and adult content. It must contain objects/games such that improve primitive school students to their mathematic skills of miss conceptions. To give the sense of progress and create a better competitive environment, we're going to add items and wildcards to the game to help students move forward using these wildcards where they hang out and prevent them from getting cold up too quickly from the game, and we're not going to ask them to watch/receive advertising or in-game money to generate a financial income from that grocery portion.
 
-# Acknowledgment:
-We would like to thank our advisor Assist. Prof. Dr. Gül Tokdemir and Meltem Koca, the founder of the Activate company, for their support, knowledge and contributions to our project.
 
 # References 
 
